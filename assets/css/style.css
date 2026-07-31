@@ -147,6 +147,13 @@ a{ color: inherit; }
   margin: 0 0 0.6rem;
   text-shadow: 0 4px 24px rgba(0,0,0,0.25);
 }
+.hero p.created-by{
+  font-family:'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+  color: var(--gold);
+  margin: 0 0 1.6rem;
+}
 .hero p.tagline{
   font-size: 1.2rem;
   color: var(--parchment-deep);
